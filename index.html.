@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Вибір платформи</title>
+</head>
+<body style="font-family: sans-serif; text-align: center; padding-top: 50px;">
+  <h2>Оберіть платформу:</h2>
+  <a id="android" href="https://play.google.com/store/apps/details?id=ua.taximob" 
+     style="display:block; margin:20px; padding:10px; background:#3ddc84; color:white; text-decoration:none; width:200px; margin-left:auto; margin-right:auto;">Android</a>
+  <a id="ios" href="https://apps.apple.com/ua/app/%D0%B5%D1%82%D0%B0%D0%BA%D1%81%D1%96-%D0%B2%D0%B0%D0%BB%D0%BA%D0%B8/id1607369208?l=uk" 
+     style="display:block; margin:20px; padding:10px; background:#000; color:white; text-decoration:none; width:200px; margin-left:auto; margin-right:auto;">iOS</a>
+
+  <script>
+    const ua = navigator.userAgent || navigator.vendor || window.opera;
+    if (/android/i.test(ua)) {
+      window.location.href = "https://play.google.com/store/apps/details?id=ua.taximob";
+    } else if (/iPad|iPhone|iPod/.test(ua) && !window.MSStream) {
+      window.location.href = "https://apps.apple.com/ua/app/%D0%B5%D1%82%D0%B0%D0%BA%D1%81%D1%96-%D0%B2%D0%B0%D0%BB%D0%BA%D0%B8/id1607369208?l=uk";
+    }
+  </script>
+</body>
+</html>
